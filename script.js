@@ -31,6 +31,7 @@
     cvToggle.addEventListener("click", function () {
       cv.hidden = !cv.hidden;
       cvToggle.setAttribute("aria-expanded", cv.hidden ? "false" : "true");
+      cvToggle.setAttribute("aria-label", cv.hidden ? "Show CV" : "Hide CV");
     });
   }
 

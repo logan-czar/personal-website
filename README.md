@@ -9,7 +9,7 @@ No dependencies, no build step. Just open the files or serve the folder.
 index.html      About — intro, resume download, CV dropdown (the landing page)
 projects.html   Projects — one card per project
 cat.html        Cat — photo gallery
-contact.html    Contact — email, GitHub, LinkedIn
+contact.html    Contact — Venmo, email, GitHub, LinkedIn
 styles.css      All styling (edit the CSS variables at the top to re-theme)
 script.js       Mobile nav toggle, CV dropdown, cat gallery lightbox
 assets/         resume.pdf (the download button links to it)
@@ -41,6 +41,11 @@ python -m http.server 8000
 
 Add a 1600x800 banner to `images/projects/`, then copy a `.project-card` block in `projects.html`.
 Use an `<a>` when the project has a link and a `<div>` when it doesn't yet.
+
+## After changing `styles.css` or `script.js`
+
+Raise the number in `styles.css?v=2` and `script.js?v=2` on all four pages. Browsers and Cloudflare keep the
+old files for up to four hours, so without a new number visitors get new pages with old styling.
 
 ## Notes
 

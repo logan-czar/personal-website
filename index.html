@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,34 +34,32 @@
 
   <main id="main" class="wrap">
     <!-- ===== intro / about me ===== -->
-    <p class="eyebrow">About</p>
     <h1 class="page-title">Hi, I'm Logan.</h1>
     <!-- TODO: replace this bio with your own. -->
     <p class="lead">
       I am a software engineer based in Chicago.
     </p>
-    <p class="muted">
-      Want the short version? Here's my resume. You can also
-      <a href="assets/resume.pdf">download it as a PDF</a>.
-    </p>
+    <p class="resume-intro">Want the short version? Here's my resume.</p>
 
     <div class="resume-actions">
       <a class="btn" href="assets/resume.pdf">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
         </svg>
         Download Resume (PDF)
       </a>
-      <button class="cv-toggle" type="button" aria-expanded="false" aria-controls="cv">
-        Don't trust my link? View my CV below
-        <svg class="cv-toggle__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <polyline points="6 9 12 15 18 9"/>
-        </svg>
-      </button>
+      <p class="cv-line">
+        Don't trust me? Expand for <span class="cv-line__end">CV
+        <button class="cv-toggle" type="button" aria-expanded="false" aria-controls="cv" aria-label="Show CV">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="3 6 8 11 13 6"/>
+          </svg>
+        </button></span>
+      </p>
     </div>
 
-    <!-- ===== CV (toggled by the button above; keep in sync with assets/resume.pdf) ===== -->
-    <noscript><style>.cv-toggle { display: none; } .cv[hidden] { display: block; }</style></noscript>
+    <!-- ===== CV (toggled by the arrow above; keep in sync with assets/resume.pdf) ===== -->
+    <noscript><style>.cv-line { display: none; } .cv[hidden] { display: block; }</style></noscript>
     <section id="cv" class="cv" aria-label="CV" hidden>
         <h2 class="cv__heading">Independent projects</h2>
         <article class="resume-item">
@@ -70,7 +68,7 @@
             <span class="resume-item__date">Dec 2026</span>
           </div>
           <ul>
-            <li>Built and launched a web app that helps trampoline and tumbling coaches build routines, calculate difficulty, and check them against USA Gymnastics level rules. Runs entirely in the browser (TypeScript).</li>
+            <li>Built and launched a TypeScript web app that helps trampoline and tumbling coaches build routines, calculate difficulty, and check them against USA Gymnastics level rules.</li>
           </ul>
         </article>
 
@@ -171,6 +169,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
