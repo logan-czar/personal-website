@@ -1,6 +1,7 @@
 /* Minimal progressive-enhancement JS:
    1. Mobile nav toggle
-   2. Cat gallery (build from a photo list) + lightbox
+   2. CV dropdown on the About page
+   3. Cat gallery (build from a photo list) + lightbox
    The site works without JS — this only adds niceties. */
 
 (function () {
@@ -20,6 +21,16 @@
         header.classList.remove("open");
         toggle.setAttribute("aria-expanded", "false");
       });
+    });
+  }
+
+  /* ---------- CV dropdown ---------- */
+  var cvToggle = document.querySelector(".cv-toggle");
+  var cv = document.getElementById("cv");
+  if (cvToggle && cv) {
+    cvToggle.addEventListener("click", function () {
+      cv.hidden = !cv.hidden;
+      cvToggle.setAttribute("aria-expanded", cv.hidden ? "false" : "true");
     });
   }
 

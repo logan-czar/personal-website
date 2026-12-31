@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Logan Czarnecki — personal website. About me, blog, cat photos, and contact.">
+  <meta name="description" content="Logan Czarnecki — personal website. About me, projects, cat photos, and contact.">
   <title>Logan Czarnecki</title>
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,7 @@
       </button>
       <nav class="site-nav" aria-label="Primary">
         <a href="index.html" class="active" aria-current="page">About</a>
-        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
         <a href="cat.html">Cat</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -45,14 +45,118 @@
       <a href="assets/resume.pdf">download it as a PDF</a>.
     </p>
 
-    <p style="margin-top: var(--space-12)">
+    <div class="resume-actions">
       <a class="btn" href="assets/resume.pdf">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
         </svg>
         Download Resume (PDF)
       </a>
-    </p>
+      <button class="cv-toggle" type="button" aria-expanded="false" aria-controls="cv">
+        Don't trust my link? View my CV below
+        <svg class="cv-toggle__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- ===== CV (toggled by the button above; keep in sync with assets/resume.pdf) ===== -->
+    <noscript><style>.cv-toggle { display: none; } .cv[hidden] { display: block; }</style></noscript>
+    <section id="cv" class="cv" aria-label="CV" hidden>
+        <h2 class="cv__heading">Independent projects</h2>
+        <article class="resume-item">
+          <div class="resume-item__head">
+            <h3 class="resume-item__role">TariffSheet <span class="resume-item__org">· <a href="https://tumble.czar.biz">tumble.czar.biz</a></span></h3>
+            <span class="resume-item__date">Dec 2026</span>
+          </div>
+          <ul>
+            <li>Built and launched a web app that helps trampoline and tumbling coaches build routines, calculate difficulty, and check them against USA Gymnastics level rules. Runs entirely in the browser (TypeScript).</li>
+          </ul>
+        </article>
+
+        <h2 class="cv__heading">Experience</h2>
+        <article class="resume-item">
+          <div class="resume-item__head">
+            <h3 class="resume-item__role">DevOps Architect <span class="resume-item__org">· IBM Consulting, Discover Financial Services</span></h3>
+            <span class="resume-item__date">2025 – Oct 2026</span>
+          </div>
+          <p class="muted">Automated business processes and environment operations during the build-out of a payment network testing environment, improving monitoring, reliability, and cost.</p>
+          <ul>
+            <li>Automated batch data loads with an AWS Lambda orchestrator that started OpenShift pods, monitored them for failures, logged results, and rolled back failed runs. Automated environment configuration management with Jenkins.</li>
+            <li>Designed automation that pulled calendar updates from multiple teams into JSON to drive scheduled jobs, replacing manual updates to shared environment schedules.</li>
+            <li>Led the handover of test environment management tools, onboarded new environments, and designed new features for environment release and management.</li>
+          </ul>
+        </article>
+        <article class="resume-item">
+          <div class="resume-item__head">
+            <h3 class="resume-item__role">DevSecOps Engineer <span class="resume-item__org">· IBM Consulting, South Carolina DHHS</span></h3>
+            <span class="resume-item__date">2024 – 2025</span>
+          </div>
+          <p class="muted">Migrated on-premises WebSphere application servers to EC2 instances on AWS.</p>
+          <ul>
+            <li>Built 57 WebSphere Application Servers, each on a dedicated EC2 instance, across 11 environments. Replaced hand-run commands and scripts with an automated, documented build process.</li>
+            <li>Automated patching and security updates using AWS Lambda, EventBridge, and Systems Manager Run Command.</li>
+          </ul>
+        </article>
+        <article class="resume-item">
+          <div class="resume-item__head">
+            <h3 class="resume-item__role">Senior Cloud Application Developer <span class="resume-item__org">· IBM Consulting, Delta Air Lines</span></h3>
+            <span class="resume-item__date">2022 – 2024</span>
+          </div>
+          <p class="muted">Containerized on-premises Java applications and migrated them to Red Hat OpenShift Service on AWS (ROSA).</p>
+          <ul>
+            <li>Developed AWS Transfer Family solutions that let the client use EFS as an FTP server for its mainframes. Wrote Python Lambda functions to validate FTP and mainframe users.</li>
+            <li>Created Infrastructure as Code pipelines with Terraform and Ansible to provision and update the client’s AWS infrastructure.</li>
+            <li>Independently built a proof of concept that used Llama and IBM Granite to translate Spring services to Quarkus, feeding compiler errors back to the model with a developer in the loop. Presented the findings to 50+ IBM developers; the approach cut code templating time by an estimated 30%.</li>
+          </ul>
+        </article>
+        <article class="resume-item">
+          <div class="resume-item__head">
+            <h3 class="resume-item__role">Cloud Application Developer <span class="resume-item__org">· IBM Consulting, MetLife</span></h3>
+            <span class="resume-item__date">2020 – 2022</span>
+          </div>
+          <p class="muted">Worked on a team of six that decoupled an on-premises insurance monolith into more than 23 Java microservices. Owned 23 of them through migration to Red Hat OpenShift on IBM Cloud and in operation.</p>
+          <ul>
+            <li>Built and integrated the infrastructure around the services, which processed claims and billing documents into Salesforce and automated underwriting processes (Groovy, Spring Boot).</li>
+            <li>Configured logging, monitoring, and autoscaling in OpenShift, scaling on schedule, message queue depth, and CPU load, with planned manual scaling ahead of weather events and enrollment periods.</li>
+            <li>Resolved over 30 security defects reported by independent auditors, supporting HIPAA compliance. Diagnosed and fixed defects in service integrations with message queues and databases.</li>
+          </ul>
+        </article>
+        <article class="resume-item">
+          <div class="resume-item__head">
+            <h3 class="resume-item__role">Associate Full-Stack Developer <span class="resume-item__org">· IBM, internal</span></h3>
+            <span class="resume-item__date">2019 – 2020</span>
+          </div>
+          <p class="muted">Developed insurance applications on Red Hat OpenShift using IBM Cloud Pak for Integration for client acquisition.</p>
+          <ul>
+            <li>Automated common client use cases with IBM Cloud Paks. Developed APIs for multiple Cloud Pak flows in Python and JavaScript.</li>
+            <li>Built an internal Angular GUI to visualize progress and system state through the steps of client business processes.</li>
+          </ul>
+        </article>
+
+        <h2 class="cv__heading">Internships</h2>
+        <dl class="cv-list">
+          <div><dt>AvidXchange</dt><dd>Developed Tier 3 support tools to monitor critical nightly database processes for financial transactions. Used .NET Framework, REST APIs, SQL Server, and Aurelia to create a support tool web application.</dd></div>
+          <div><dt>General Atomics</dt><dd>Researched, documented, and integrated dynamic in-flight route planning software for Unmanned Aerial Systems (UAS). Used Java and Apache libraries for route planning and Qt Creator for the GUI.</dd></div>
+          <div><dt>Inertial Labs</dt><dd>Improved calibration, testing, and data analysis of machine learning algorithms used by OptoWOM-II cameras and Inertial Labs sensors. Built a Linux test server and wrote C and Python scripts to run test data analysis in parallel, increasing analysis speed by up to 40%.</dd></div>
+        </dl>
+
+        <h2 class="cv__heading">Skills</h2>
+        <dl class="cv-list">
+          <div><dt>Languages</dt><dd>Java, Python, Groovy, JavaScript, SQL</dd></div>
+          <div><dt>Frameworks and databases</dt><dd>Spring Boot, Quarkus, Angular, MySQL</dd></div>
+          <div><dt>DevOps</dt><dd>Docker, Kubernetes, Helm, GitLab, Jenkins, AWS CodeBuild/CodeDeploy, UrbanCode Deploy</dd></div>
+          <div><dt>Cloud</dt><dd>AWS (Lambda, EC2, EventBridge, Systems Manager, Transfer Family), Terraform, Ansible, Red Hat OpenShift</dd></div>
+          <div><dt>AI</dt><dd>Claude, Codex, Copilot, Antigravity, Llama, IBM Granite, watsonx</dd></div>
+          <div><dt>Familiar with</dt><dd>Kafka, Redis, MongoDB, React, PyTorch, LangChain, RAG, Perl; C# and Unity (hobby projects)</dd></div>
+        </dl>
+
+        <h2 class="cv__heading">Education and certifications</h2>
+        <dl class="cv-list">
+          <div><dt>Clemson University, 2019</dt><dd>BS Computer Science, minor in Cybersecurity</dd></div>
+          <div><dt>AWS</dt><dd>Certified Solutions Architect – Associate</dd></div>
+        </dl>
+    </section>
   </main>
 
   <!-- ===== shared footer (keep in sync across pages) ===== -->

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Logan Czarnecki's blog — coming soon.">
-  <title>Blog · Logan Czarnecki</title>
+  <meta name="description" content="Projects by Logan Czarnecki: TariffSheet and Czar's BotBench.">
+  <title>Projects · Logan Czarnecki</title>
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,33 +25,41 @@
       </button>
       <nav class="site-nav" aria-label="Primary">
         <a href="index.html">About</a>
-        <a href="blog.html" class="active" aria-current="page">Blog</a>
+        <a href="projects.html" class="active" aria-current="page">Projects</a>
         <a href="cat.html">Cat</a>
         <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="wrap">
-    <p class="eyebrow">Blog</p>
-    <h1 class="page-title">Writing</h1>
-    <p class="lead">A place for notes, projects, and the occasional deep dive. Posts are on the way.</p>
+  <main id="main" class="wrap wrap--wide">
+    <p class="eyebrow">Projects</p>
+    <h1 class="page-title">Things I'm building</h1>
 
-    <div class="notice">
-      <h2>Work in progress</h2>
-      <p class="muted">No posts yet — check back soon.</p>
+    <div class="project-grid">
+      <a class="project-card" href="https://tumble.czar.biz">
+        <img class="project-card__art" src="images/projects/tariffsheet.webp" width="1600" height="800"
+             alt="A stick-figure gymnast tumbling down a long blue strip and another flipping across a double mini to a landing pose, beside a filled-in trampoline competition card for Lance">
+        <div class="project-card__body">
+          <h2 class="project-card__name">TariffSheet</h2>
+          <p class="project-card__meta">tumble.czar.biz <span aria-hidden="true">↗</span></p>
+          <p class="project-card__desc">
+            A routine builder for trampoline and tumbling coaches. Put a routine together and it
+            adds up the difficulty, checks it against USA Gymnastics level rules, and prints a
+            competition card.
+          </p>
+        </div>
+      </a>
+
+      <div class="project-card">
+        <img class="project-card__art" src="images/projects/botbench.webp" width="1600" height="800"
+             alt="Robot dodgeball: a round blue Goblin has just uppercut a red Captain into the air while a skeletal blue Striker winds up to throw a red ball at him, in front of the words Czar's BotBench">
+        <div class="project-card__body">
+          <h2 class="project-card__name">Czar's BotBench</h2>
+          <p class="project-card__meta">Coming soon</p>
+        </div>
+      </div>
     </div>
-
-    <!-- When you have posts, delete the notice above and use this list.
-         Add a post by creating blog/your-post.html and copying an item here. -->
-    <!--
-    <ul class="post-list">
-      <li>
-        <a href="blog/hello-world.html">Hello, world</a>
-        <time datetime="2026-07-01">July 1, 2026</time>
-      </li>
-    </ul>
-    -->
   </main>
 
   <!-- ===== shared footer (keep in sync across pages) ===== -->
